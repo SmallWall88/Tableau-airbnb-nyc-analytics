@@ -1,0 +1,44 @@
+{
+  "listing_rows": 36111,
+  "positive_known_price_rows": 21328,
+  "borough_counts": {
+    "Bronx": 1121,
+    "Brooklyn": 13237,
+    "Manhattan": 16081,
+    "Queens": 5306,
+    "Staten Island": 366
+  },
+  "price_by_borough": {
+    "Bronx": {
+      "count": 828,
+      "mean": 130.39,
+      "median": 94.5
+    },
+    "Brooklyn": {
+      "count": 7484,
+      "mean": 247.62,
+      "median": 130.0
+    },
+    "Manhattan": {
+      "count": 9381,
+      "mean": 1215.87,
+      "median": 230.0
+    },
+    "Queens": {
+      "count": 3324,
+      "mean": 333.33,
+      "median": 103.0
+    },
+    "Staten Island": {
+      "count": 311,
+      "mean": 125.56,
+      "median": 99.0
+    }
+  },
+  "room_type_counts": {
+    "Entire home/apt": 19167,
+    "Private room": 16350,
+    "Hotel room": 351,
+    "Shared room": 243
+  }
+}

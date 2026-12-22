@@ -1,0 +1,31 @@
+[
+  {
+    "source": "Murillo_Bernie_Airbnb_Dashboard.twbx",
+    "worksheets": [
+      "Airbnb Earnings",
+      "Geographical Features Affecting Price",
+      "Most Affordable Borough",
+      "Most Profitable Host",
+      "Most Rentals Listed",
+      "New Host Per Year",
+      "Price Breakdown for One Borough",
+      "Pricing Factors Aside from Location",
+      "Typical Rental Type by Borough"
+    ],
+    "dashboards": [
+      "Airbnb New York City Analysis Dashboard"
+    ],
+    "stories": []
+  },
+  {
+    "source": "Murillo_Bernie_Airbnb_Story.twbx",
+    "worksheets": [
+      "Average Price for Houses in Biggest Competing Neighborhoood",
+      "Biggest Competition for Similar Properties",
+      "Price Range for Julie’s Home",
+      "Price Range for Julie’s Home After Renovations"
+    ],
+    "dashboards": [],
+    "stories": []
+  }
+]
